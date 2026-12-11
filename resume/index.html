@@ -81,7 +81,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #f5d1b4;outline-offset:5p
 </style><style id="local-preview-fix">
 .resume-scroll-word{bottom:calc(100% + var(--resume-gap,7px))}.hero:after{display:none}.hero-scroll-link{position:absolute;right:2%;bottom:75px;display:grid;place-items:center;border:1px solid #dfd5c6;width:74px;height:74px;border-radius:50%;font-size:32px;color:#f3e1d1;text-decoration:none;transition:background .25s,color .25s;animation:bob 3s cubic-bezier(.45,.05,.25,1) infinite alternate}.hero-scroll-link:hover{background:#f2dfce;color:#064d48}
 .portfolio-previews{grid-template-columns:1fr 1fr;gap:16px;margin:28px 0 0}.portfolio-previews a:nth-child(2){margin-top:0}.portfolio-previews img{width:100%;height:auto}.portfolio-previews span{font-size:12px}
-.project-preview{display:block;position:relative;width:100%;margin:25px 0 0!important;overflow:hidden;border-radius:12px;text-decoration:none!important;opacity:.76;transition:opacity .45s cubic-bezier(.22,1,.36,1),transform .45s cubic-bezier(.22,1,.36,1)}.project-preview img{display:block;width:100%;height:auto;transition:transform .6s cubic-bezier(.22,1,.36,1)}.project-preview-label{position:absolute;inset:auto 0 0;padding:30px 18px 16px;background:linear-gradient(transparent,#102621ed);color:#fff;font-size:14px}.project-preview-label small{display:block;color:#e2e7dc;font-size:11px;margin-top:3px}.project:hover .project-preview,.project-preview:focus-visible,.project-preview:hover{opacity:1}.project-preview:hover img{transform:scale(1.035)}.project-preview:focus-visible,.hero-scroll-link:focus-visible{outline:3px solid #f4c5ae;outline-offset:4px}
+.project-preview{display:block;position:relative;width:100%;margin:25px 0 0!important;overflow:hidden;border-radius:12px;text-decoration:none!important;opacity:.76;transition:opacity .45s cubic-bezier(.22,1,.36,1),transform .45s cubic-bezier(.22,1,.36,1)}.project-preview img{display:block;width:100%;height:auto;transition:transform .6s cubic-bezier(.22,1,.36,1)}.project:hover .project-preview,.project-preview:focus-visible,.project-preview:hover{opacity:1}.project-preview:hover img{transform:scale(1.035)}.project-preview:focus-visible,.hero-scroll-link:focus-visible{outline:3px solid #f4c5ae;outline-offset:4px}
 @media(max-width:700px){.hero-scroll-link{bottom:25px;width:47px;height:47px;font-size:24px}.portfolio-previews{grid-template-columns:1fr;gap:22px}.project-preview{opacity:1}}
 @media(prefers-reduced-motion:reduce){.hero-scroll-link{animation:none}.project-preview,.project-preview img{transition:none}.project-preview:hover img{transform:none}}
 @media print{.hero-scroll-link,.project-preview{display:none}}
@@ -206,7 +206,7 @@ html.motion-ready.scroll-story-active .scroll-flow.reveal .flow-arrow,html.motio
 }
 </style><style id="project-motion-previews">
 .project-heading-context{
- display:block;margin-bottom:.6em;font:600 clamp(14px,1.35vw,19px)/1.25 Onest,sans-serif;
+ display:block;margin:0 0 .35em clamp(2px,.34vw,5px);font:600 clamp(14px,1.35vw,19px)/1.25 Onest,sans-serif;
  letter-spacing:.04em;text-transform:none;color:#d6dfd0;
 }
 .project-heading-context + .fitted-line{display:block}
@@ -222,7 +222,6 @@ html.motion-ready.scroll-story-active .scroll-flow.reveal .flow-arrow,html.motio
 }
 .project-screen .project-motion{opacity:0;transition:opacity .18s ease-out;pointer-events:none}
 .project-screen .project-motion.is-playing{opacity:1}
-.app-heading .project-preview .project-preview-label{position:static;display:block;background:none;padding:12px 0 0;color:#f3e1d1;line-height:1.35}
  .project-frames{position:absolute;inset:0;opacity:0}
  .project-frames.is-ready{opacity:1}
  .project-frames > i{position:absolute;inset:0;background-image:var(--preview-sheet);background-size:1000% 1000%;background-repeat:no-repeat}
@@ -313,9 +312,7 @@ html.motion-ready.scroll-story-active .scroll-flow.reveal .flow-arrow,html.motio
      <div class="project-frames" data-src="assets/karat-plus-frames.webp"><i></i><i></i></div>
     </div>
    </div>
-   <span class="project-preview-label">Посмотреть Карат-Плюс <span aria-hidden="true">↗</span><small>Открыть сайт</small></span>
   </a>
-  <p class="rank">Независимый концепт · GitHub Pages</p>
   <details class="project-benefit">
    <summary>Как вам это поможет?<span class="project-benefit-icon" aria-hidden="true"></span></summary>
    <p>Покупатель может посмотреть материалы и подобрать кровлю за три шага.</p>
@@ -323,8 +320,8 @@ html.motion-ready.scroll-story-active .scroll-flow.reveal .flow-arrow,html.motio
  </div>
  <div class="app-body">
   <p>Разработал новую версию сайта «Карат-Плюс». Собрал каталог кровли, фасадных и ландшафтных материалов и добавил подбор кровли по ответам покупателя.</p>
-  <p>На главной связал прокрутку с видеорядом: кадры показывают стройку, кровлю и готовый дом. Подготовил адаптивную версию и опубликовал демо на GitHub Pages.</p>
-  <p class="project-tools">React · TypeScript · CSS · GitHub Pages</p>
+  <p>Сгенерировал видеоряд в Higgsfield через MCP и связал его с прокруткой. Создал и отрендерил анимированные 3D-модели в Three.js.</p>
+  <p class="project-tools">React · TypeScript · CSS · Vite · FastAPI · SQLite · Three.js · Higgsfield&nbsp;MCP · GitHub&nbsp;Pages</p>
  </div>
 </article><article class="app project" id="rag-project"><div class="app-heading"><h3><span class="fitted-line"><span>ИИ-помощник</span></span> <span class="fitted-line"><span>на сайте</span></span></h3><a class="project-preview" href="https://rag-portfolio-galihey.gali-hey.chatgpt.site" target="_blank" rel="noopener noreferrer" aria-label="Открыть демо ИИ-помощника"><div class="project-stage" aria-hidden="true">
  <div class="project-screen">
@@ -332,7 +329,7 @@ html.motion-ready.scroll-story-active .scroll-flow.reveal .flow-arrow,html.motio
   <video class="project-motion" data-src="assets/rag-smooth.mp4" muted playsinline preload="none" tabindex="-1" disablepictureinpicture loop></video>
   <div class="project-frames" data-src="assets/rag-smooth.webp?v=280"><i></i><i></i></div>
  </div>
-</div><span class="project-preview-label">Посмотреть ИИ-помощника <span aria-hidden="true">↗</span><small>Открыть демо</small></span></a><p class="rank">Демо · 6 проектов</p><details class="project-benefit">
+</div></a><details class="project-benefit">
  <summary>Как вам это поможет?<span class="project-benefit-icon" aria-hidden="true"></span></summary>
  <p>Посетитель задаёт вопрос, а ИИ находит ответ по материалам вашего сайта.</p>
 </details></div><div class="app-body"><p>Создал локального помощника с RAG-подходом: сначала он находит нужные фрагменты в описаниях моих проектов, затем отвечает на вопрос и показывает цитаты. Добавил сравнение опыта с требованиями вакансии. Весь корпус в каждый запрос не передаётся.</p><p>Для поиска использовал BM25 и embeddings, для ответов — gpt-4.1-mini через OpenAI API. Сервер на FastAPI проверяет точное совпадение цитат с найденными фрагментами. Приватные документы не индексируются.</p><p class="project-tools">Python · FastAPI · OpenAI API · BM25 · embeddings · SQLite · HTML/CSS/JavaScript</p></div></article><article class="app project"><div class="app-heading"><h3><span class="fitted-line"><span>Коммерческий</span></span> <span class="fitted-line"><span>бот с ChatGPT</span></span></h3><p class="rank">2023 · около 60 оплат за время работы</p><details class="project-benefit">
